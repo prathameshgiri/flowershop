@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Red Romance Roses",
+    "price": 499,
+    "rating": 5,
+    "image": "https://i.pinimg.com/736x/49/04/49/4904492b5b35250571d8afabb886aa9a.jpg",
+    "category": "Roses"
+  },
+  {
+    "id": 2,
+    "name": "Tulip Basket",
+    "price": 850,
+    "rating": 4,
+    "image": "https://i.pinimg.com/736x/39/b9/e5/39b9e56eef9773acf89a6130e8197f30.jpg",
+    "category": "Bouquets"
+  },
+  {
+    "id": 3,
+    "name": "Wedding Floral Set",
+    "price": 5499,
+    "rating": 5,
+    "image": "https://i.pinimg.com/736x/a9/50/56/a950569bf5d4b5ac5b0c8aea1ad8658f.jpg",
+    "category": "Wedding Flowers"
+  },
+  {
+    "id": 4,
+    "name": "Luxury Orchid Box",
+    "price": 2999,
+    "rating": 5,
+    "image": "https://i.pinimg.com/1200x/ce/95/bc/ce95bccc5743ee5fd9a1e6dccc359d80.jpg",
+    "category": "Anniversary Flowers"
+  },
+  {
+    "id": 5,
+    "name": "Sunflower Bundle",
+    "price": 350,
+    "rating": 4,
+    "image": "https://i.pinimg.com/736x/0a/b8/76/0ab876cb227e39ee3d6e960556db9878.jpg",
+    "category": "Birthday Flowers"
+  },
+  {
+    "id": 6,
+    "name": "Rose Bouquet",
+    "price": 1200,
+    "rating": 5,
+    "image": "https://i.pinimg.com/1200x/75/af/ed/75afed2d90283cadfd6a1513db01cc0f.jpg",
+    "category": "Bouquets"
+  }
+]

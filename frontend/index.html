@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Fresh Flowers Delivered With Love. The best online flower shop for all your floral needs.">
+    <title>Flora - Fresh Flowers Delivered With Love</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+</head>
+
+<body>
+
+    <!-- Loader -->
+    <div class="loader-wrapper" id="loader">
+        <div class="flower-loader">
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="petal"></div>
+        </div>
+        <p>Gently blooming...</p>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <a href="#home">Flora<span>.</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="cart-btn" id="cartToggle">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <div class="orders-btn" id="ordersToggle" style="display: none;">
+                    <i class="fas fa-box-open"></i>
+                    <span class="btn-label" style="font-size: 0.8rem; font-weight: 600; margin-left: 8px;">My
+                        Orders</span>
+                </div>
+                <div class="user-btn" id="loginToggle">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content container">
+            <h1 data-aos="fade-up">Fresh Flowers <br><span>Delivered With Love</span></h1>
+            <p data-aos="fade-up" data-aos-delay="200">Experience the elegance of nature's finest creations. From
+                vibrant roses to exotic orchids, we curate handcrafted bouquets that speak the language of your heart.
+                Whether it's a birthday celebration, a romantic gesture, or a simple 'thank you', Flora brings beauty to
+                every moment.</p>
+            <div class="hero-features" data-aos="fade-up" data-aos-delay="300">
+                <div class="hero-feat"><i class="fas fa-check-circle"></i> Same Day Delivery</div>
+                <div class="hero-feat"><i class="fas fa-check-circle"></i> Farm Fresh Blooms</div>
+                <div class="hero-feat"><i class="fas fa-check-circle"></i> Custom Arrangements</div>
+            </div>
+            <div class="hero-btns" data-aos="fade-up" data-aos-delay="400">
+                <a href="#products" class="btn btn-primary">Shop Now</a>
+                <a href="#about" class="btn btn-outline">Our Story</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80&w=1200" alt="Beautiful Flowers">
+            <div class="overlay"></div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories container">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Floral Collections</h2>
+            <p>Pick the perfect bloom for your moment</p>
+        </div>
+        <div class="category-grid">
+            <div class="category-card" data-aos="zoom-in" data-aos-delay="100">
+                <img src="https://i.pinimg.com/736x/ff/5a/ee/ff5aee4a922c8785d9cbbb02071e9c04.jpg" alt="Roses">
+                <div class="category-info">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Roses</h3>
+                </div>
+            </div>
+            <div class="category-card" data-aos="zoom-in" data-aos-delay="200">
+                <img src="https://i.pinimg.com/736x/ed/9d/43/ed9d432ccd884f3a497a6f0921bc4a5b.jpg" alt="Bouquets">
+                <div class="category-info">
+                    <i class="fas fa-spa"></i>
+                    <h3>Bouquets</h3>
+                </div>
+            </div>
+            <div class="category-card" data-aos="zoom-in" data-aos-delay="300">
+                <img src="https://i.pinimg.com/736x/37/a8/c4/37a8c4452ed41574744b703d45321ae8.jpg" alt="Wedding">
+                <div class="category-info">
+                    <i class="fas fa-ring"></i>
+                    <h3>Wedding</h3>
+                </div>
+            </div>
+            <div class="category-card" data-aos="zoom-in" data-aos-delay="400">
+                <img src="https://i.pinimg.com/736x/80/65/8e/80658ef735d4296bb0d8ebbba111b774.jpg" alt="Birthday">
+                <div class="category-info">
+                    <i class="fas fa-cake-candles"></i>
+                    <h3>Birthday</h3>
+                </div>
+            </div>
+            <div class="category-card" data-aos="zoom-in" data-aos-delay="500">
+                <img src="https://i.pinimg.com/1200x/4a/f5/9f/4af59fa7d6b48d442eb1cee3e256b822.jpg" alt="Anniversary">
+                <div class="category-info">
+                    <i class="fas fa-heart"></i>
+                    <h3>Anniversary</h3>
+                </div>
+            </div>
+            <div class="category-card" data-aos="zoom-in" data-aos-delay="600">
+                <img src="https://i.pinimg.com/1200x/69/13/76/691376c909a5295eea3c3440dc270558.jpg" alt="Plants">
+                <div class="category-info">
+                    <i class="fas fa-seedling"></i>
+                    <h3>Indoor Plants</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products container">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Our Best Sellers</h2>
+            <p>Thoughtfully selected for you</p>
+        </div>
+        <div class="product-grid" id="productList">
+            <!-- Products will be loaded here via JS -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container about-wrapper">
+            <div class="about-image" data-aos="fade-right">
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=800" alt="Our Story">
+            </div>
+            <div class="about-content" data-aos="fade-left">
+                <h2>Our Story</h2>
+                <p>What started as a small family passion for gardening has blossomed into Flora. We believe that
+                    flowers aren't just plants; they are messengers of emotions, bridges between hearts, and silent
+                    carriers of joy.</p>
+                <div class="features">
+                    <div class="feature-item">
+                        <i class="fas fa-hands-holding-child"></i>
+                        <span>Handcrafted Bouquets</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-truck-fast"></i>
+                        <span>Fast Delivery</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-medal"></i>
+                        <span>Premium Quality</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Our Floral Gallery</h2>
+                <p>Capturing the essence of nature's beauty</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://i.pinimg.com/736x/14/5b/18/145b184ac7189641289982b4922b1b95.jpg" alt="Gallery 1">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://i.pinimg.com/736x/84/89/41/848941d8a679c7f5af949212cc9191c1.jpg" alt="Gallery 2">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://i.pinimg.com/1200x/76/85/b4/7685b44f5c5933d1866965452d2cd2eb.jpg" alt="Gallery 3">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://i.pinimg.com/1200x/13/c9/01/13c901c21cf933079a8cb1caa24bbc6b.jpg" alt="Gallery 4">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="https://i.pinimg.com/736x/19/7d/32/197d327f15cd1e72bab6c5116928dfd5.jpg" alt="Gallery 5">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="600">
+                    <img src="https://i.pinimg.com/736x/55/fd/2f/55fd2f7da28c32aee6cd8a4b6df3551b.jpg" alt="Gallery 6">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials container">
+        <div class="section-title" data-aos="fade-up">
+            <h2>What Our Customers Say</h2>
+        </div>
+        <div class="testimonial-slider" id="testimonialSlider">
+            <div class="testimonial-card" data-aos="fade-up">
+                <div class="stars">★★★★★</div>
+                <p>"The roses were incredibly fresh and stayed beautiful for over a week. Best service in town!"</p>
+                <h4>Ananya Sharma</h4>
+            </div>
+            <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="stars">★★★★★</div>
+                <p>"Ordered a wedding floral set and it was beyond my expectations. Truly premium quality."</p>
+                <h4>Rahul Verma</h4>
+            </div>
+            <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="stars">★★★★★</div>
+                <p>"The orchid box was the perfect gift for my mother. She loved the packaging so much."</p>
+                <h4>Sneha Patil</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-card" data-aos="fade-up">
+                <div class="contact-card-info">
+                    <div class="contact-header">
+                        <span class="subtitle">Contact Us</span>
+                        <h2>Get In Touch</h2>
+                        <p>We'd love to hear from you. Whether you have a question about our bouquets, shipping, or
+                            anything else, our team is ready to answer all your floral inquiries.</p>
+                    </div>
+
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Visit Our Studio</h3>
+                                <p>123 Floral Avenue, Bloom City, NY 10001</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Call Us Directly</h3>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope-open-text"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Email Inquiries</h3>
+                                <p>hello@flora-shop.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <h4>Follow Our Growth</h4>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-card-form">
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" placeholder="John Doe" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" placeholder="Tell us what's on your mind..." rows="5"
+                                    required></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Your Message <i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col logo-col">
+                <a href="#" class="logo">Flora<span>.</span></a>
+                <p>Bringing nature's finest beauty to your doorstep.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Shop</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Hours</h3>
+                <ul>
+                    <li>Mon - Fri: 9am - 8pm</li>
+                    <li>Sat: 10am - 6pm</li>
+                    <li>Sun: Closed</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Flora Shop. Developed by Uzra Devnale</p>
+        </div>
+    </footer>
+
+    <!-- Login Section - Premium Overlay -->
+    <div class="modal" id="loginModal">
+        <div class="login-split-container">
+            <span class="close login-close">&times;</span>
+            <div class="login-image">
+                <img src="https://images.unsplash.com/photo-1522673607200-1648834eaa57?q=80&w=800"
+                    alt="Login Background">
+                <div class="login-image-overlay">
+                    <h2>Join Our <br><span>Floral Family</span></h2>
+                    <p>Exclusive offers, early access to new collections, and a faster checkout experience await you.
+                    </p>
+                </div>
+            </div>
+            <div class="login-form-area">
+                <div class="login-header">
+                    <h2>Welcome Back</h2>
+                    <p>Enter your credentials to manage your orders</p>
+                </div>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="loginEmail" placeholder="your@email.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <div class="input-wrapper">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="loginPassword" placeholder="••••••••" required>
+                        </div>
+                    </div>
+
+                    <div class="login-helpers">
+                        <label class="remember-me">
+                            <input type="checkbox"> Remember me
+                        </label>
+                        <a href="#" class="forgot-pass">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100 login-submit">Sign In</button>
+
+                    <div class="divider"><span>Or continue with</span></div>
+
+                    <button type="button" id="autoFillBtn" class="btn btn-outline w-100 demo-btn">
+                        <i class="fas fa-magic"></i> Auto Fill Demo Account
+                    </button>
+                </form>
+                <div class="login-footer">
+                    <p>Don't have an account? <a href="#">Create Account</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="cartModal">
+        <div class="modal-content cart-content">
+            <span class="close">&times;</span>
+            <h2>Your Shopping Bag</h2>
+            <div class="cart-items" id="cartItems">
+                <!-- Cart items will be here -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotalValue">₹0</span>
+                </div>
+                <button class="btn btn-primary w-100" id="checkoutBtn">Checkout Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- My Orders Modal -->
+    <div class="modal" id="ordersModal">
+        <div class="modal-content orders-content">
+            <div class="orders-modal-header">
+                <span class="close" style="color: white;">&times;</span>
+                <h2>My Order History</h2>
+                <p>Track and manage your handcrafted floral purchases</p>
+            </div>
+            <div id="userOrdersList">
+                <!-- User orders will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div id="toast" class="toast"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

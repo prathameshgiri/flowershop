@@ -1,0 +1,119 @@
+[
+  {
+    "id": "ORD-1773314399328",
+    "customerEmail": "diksha1@user.com",
+    "items": [
+      {
+        "id": 2,
+        "name": "Tulip Basket",
+        "price": 850,
+        "rating": 4,
+        "image": "https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?q=80&w=600",
+        "category": "Bouquets",
+        "quantity": 1
+      },
+      {
+        "id": 3,
+        "name": "Wedding Floral Set",
+        "price": 5499,
+        "rating": 5,
+        "image": "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=600",
+        "category": "Wedding Flowers",
+        "quantity": 1
+      }
+    ],
+    "total": "6349.00",
+    "status": "Delivered",
+    "date": "3/12/2026, 4:49:59 PM"
+  },
+  {
+    "id": "ORD-1773315132715",
+    "customerEmail": "urza@user.com",
+    "items": [
+      {
+        "id": 2,
+        "name": "Tulip Basket",
+        "price": 850,
+        "rating": 4,
+        "image": "https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?q=80&w=600",
+        "category": "Bouquets",
+        "quantity": 1
+      }
+    ],
+    "total": "850.00",
+    "status": "Processing",
+    "date": "3/12/2026, 5:02:12 PM"
+  },
+  {
+    "id": "ORD-1773315613464",
+    "customerEmail": "urza@user.com",
+    "items": [
+      {
+        "id": 3,
+        "name": "Wedding Floral Set",
+        "price": 5499,
+        "rating": 5,
+        "image": "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=600",
+        "category": "Wedding Flowers",
+        "quantity": 3
+      }
+    ],
+    "total": "16497.00",
+    "status": "Delivered",
+    "date": "3/12/2026, 5:10:13 PM"
+  },
+  {
+    "id": "ORD-1773315830276",
+    "customerEmail": "urza@user.com",
+    "items": [
+      {
+        "id": 3,
+        "name": "Wedding Floral Set",
+        "price": 5499,
+        "rating": 5,
+        "image": "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=600",
+        "category": "Wedding Flowers",
+        "quantity": 1
+      }
+    ],
+    "total": "5499.00",
+    "status": "Shipped",
+    "date": "3/12/2026, 5:13:50 PM"
+  },
+  {
+    "id": "ORD-1773315938647",
+    "customerEmail": "urza@user.com",
+    "items": [
+      {
+        "id": 3,
+        "name": "Wedding Floral Set",
+        "price": 5499,
+        "rating": 5,
+        "image": "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=600",
+        "category": "Wedding Flowers",
+        "quantity": 1
+      }
+    ],
+    "total": "5499.00",
+    "status": "Cancelled",
+    "date": "3/12/2026, 5:15:38 PM"
+  },
+  {
+    "id": "ORD-1773316239761",
+    "customerEmail": "urza@user.com",
+    "items": [
+      {
+        "id": 3,
+        "name": "Wedding Floral Set",
+        "price": 5499,
+        "rating": 5,
+        "image": "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=600",
+        "category": "Wedding Flowers",
+        "quantity": 1
+      }
+    ],
+    "total": "5499.00",
+    "status": "Delivered",
+    "date": "3/12/2026, 5:20:39 PM"
+  }
+]
